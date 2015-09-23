@@ -19,7 +19,9 @@ One defines abstract classes to encapsulate the typical information like
     * Name, Surname, Adress, Phone Number, Email, Profession, Role(Responsibility), Age, Date of membership
 * Activity
     * Name, location, Members, Schedule
+
 Based on these abstract classes one defines the base classes, which will be used in the following UI forms
+
 1. Mosque form
  * Should have general information about units.
 2. Counsel unit form
